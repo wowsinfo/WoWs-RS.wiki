@@ -1,4 +1,4 @@
-#Welcome to the WoWs Real wiki!
+# WoWs Real
 ## How to use
 Open WoWs Real before opening World of Warships and press start to launch the game.
 If you are the first time using WoWs Real, please choose your game directory.
